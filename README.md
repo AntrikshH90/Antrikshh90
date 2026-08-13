@@ -2,7 +2,7 @@
   <table border="0">
     <tr>
       <td width="30%" align="center">
-        <h2><b>second-Year B.Tech student</b></h2>
+        <h2><b>Second-Year B.Tech student</b></h2>
         <h3>Artificial Intelligence & Machine Learning</h3>
       </td>
       <td width="40%" align="center">
@@ -37,9 +37,9 @@
 
 ### I'm Antriksh Yadav!
 
-I'm a first-year undergraduate student at **Dr. A.P.J. Abdul Kalam Technical University (AKTU)**, specializing in **Artificial Intelligence and Machine Learning (AIML)**. I have a mission to architect high-impact AI solutions while maintaining a professional, open-source presence.
+I'm a Second-year undergraduate student at **Dr. A.P.J. Abdul Kalam Technical University (AKTU)**, specializing in **Artificial Intelligence and Machine Learning (AIML)**. I have a mission to architect high-impact AI solutions while maintaining a professional, open-source presence.
 
-- 👨‍💻 **Role:** Member of Google Developer Group (GDG) & VIBE CODDER.
+- 👨‍💻 **Role:** Member of Google Developer Group (GDG).
 - 💡 **Passion:** Deep Learning, Predictive Data Analytics, and Generative AI.
 - 🏛️ **Leadership:** Actively serving as a Campus Ambassador for IIT Guwahati.
 - 🎓 **Credentials:** McKinsey Forward Program Scholar, HP Global Graduate & Google Cloud Innovator.
