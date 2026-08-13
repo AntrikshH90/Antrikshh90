@@ -2,7 +2,7 @@
   <table border="0">
     <tr>
       <td width="30%" align="center">
-        <h2><b>First-Year B.Tech student</b></h2>
+        <h2><b>second-Year B.Tech student</b></h2>
         <h3>Artificial Intelligence & Machine Learning</h3>
       </td>
       <td width="40%" align="center">
